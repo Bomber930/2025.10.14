@@ -1,0 +1,79 @@
+=== Average of MSE over 100 runs ===
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=20, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== PC MSE (Bayes predictive) ===
+Average MSE(MST)  : 35.030102  [used runs: 100/100]
+Average MSE(RMST) : 3.011845  [used runs: 100/100]
+Average MSE(WMST) : 2.995757  [used runs: 100/100]
+--- Five-number summary (Jeffreys) ---
+MST  -> min=0.005270, 25%=1.867553, median=10.350268, 75%=43.383392, max=349.509731
+RMST -> min=0.000803, 25%=0.298297, median=1.354724, 75%=3.731123, max=24.016169
+WMST -> min=0.000527, 25%=0.292261, median=1.352459, 75%=3.701449, max=23.945300
+
+=== PC posterior-mean MSE (direct metrics) ===
+Average MSE(MST)  : 34.792493
+Average MSE(RMST) : 3.021171
+Average MSE(WMST) : 3.004954
+--- Five-number summary (posterior-mean) ---
+MST  -> min=0.005270, 25%=1.867553, median=10.350268, 75%=43.383392, max=349.509731
+RMST -> min=0.000803, 25%=0.298297, median=1.354724, 75%=3.731123, max=24.016169
+WMST -> min=0.000527, 25%=0.292261, median=1.352459, 75%=3.701449, max=23.945300
+
+=== PC posterior-median MSE (direct metrics) ===
+Average MSE(MST)  : 25.878298
+Average MSE(RMST) : 3.084195
+Average MSE(WMST) : 3.069246
+--- Five-number summary (posterior-median) ---
+MST  -> min=0.001467, 25%=1.841672, median=10.054910, 75%=29.106225, max=260.250765
+RMST -> min=0.000058, 25%=0.290157, median=1.351348, 75%=3.722365, max=24.762483
+WMST -> min=0.000110, 25%=0.290666, median=1.340336, 75%=3.704115, max=24.712873
+
+=== MLE-based MSE ===
+Average MSE(MST)  : 25.029444  [used runs: 92/100]
+Average MSE(RMST) : 2.965083  [used runs: 92/100]
+Average MSE(WMST) : 2.955456  [used runs: 92/100]
+--- Five-number summary (MLE) ---
+MST  -> min=0.000242, 25%=1.609813, median=8.294744, 75%=23.086410, max=354.521803
+RMST -> min=0.000017, 25%=0.191876, median=1.203349, 75%=4.885657, max=21.940074
+WMST -> min=0.000002, 25%=0.201510, median=1.204085, 75%=4.875642, max=21.910559
+
+=== Parameter MSE (MLE) ===
+alpha  : 0.068299
+lambda : 0.000627
+
+=== Average Prediction Interval Coverage (95%) ===
+Bayes Posterior Predictive Coverage : 0.977300  [used runs: 100/100]
+MLE  Predictive Coverage            : 0.967935  [used runs: 92/100]
+
+=== Matched-set Averages ===
+[Bayes | MLE-valid]  MSE(MST)  : 35.830336  [runs: 92]
+[Bayes | MLE-valid]  MSE(RMST) : 2.723029  [runs: 92]
+[Bayes | MLE-valid]  MSE(WMST) : 2.708248  [runs: 92]
+[MLE   | Bayes-valid] MSE(MST) : 25.029444  [runs: 92]
+[MLE   | Bayes-valid] MSE(RMST): 2.965083  [runs: 92]
+[MLE   | Bayes-valid] MSE(WMST): 2.955456  [runs: 92]
+
+=== Average 95% Prediction Interval Width ===
+Bayes: mean=86.762566, median=82.598689  [used runs: 100/100]
+MLE  : mean=3895259303996770.000000, median=136.550293  [used runs: 92/100]
+
+=== Bayes Parameter Estimates across runs (mean of per-run summaries) ===
+alpha: mean(of means)=1.024159, mean(of medians)=1.011492
+lambda: mean(of means)=0.053186, mean(of medians)=0.048919
+
+=== Estimates (Posterior Predictive vs MLE) per run ===
+MST  True=20.000000 | PP mean=22.212020 (bias mean=2.212020, bias median=1.066367) | MLE mean=21.374017 (bias mean=1.374017, bias median=0.387834)
+RMST True=15.000000 | PP mean=14.129339 (bias mean=-0.870661, bias median=-0.840452) | MLE mean=15.147706 (bias mean=0.147706, bias median=0.246527)
+WMST True=14.428080 | PP mean=13.563142 (bias mean=-0.864938, bias median=-0.836397) | MLE mean=14.577282 (bias mean=0.149201, bias median=0.250527)
+--- Five-number summaries (values, not MSE) ---
+MST  PP : min=11.276725, Q1=18.317493, med=21.066367, Q3=26.145608, max=38.966092
+MST  MLE: min=11.419636, Q1=18.233911, med=20.387834, Q3=24.106980, max=38.828749
+RMST PP : min=10.195740, Q1=13.175353, med=14.159548, Q3=15.297121, max=18.077491
+RMST MLE: min=10.964806, Q1=14.009074, med=15.246527, Q3=16.136634, max=19.684023
+WMST PP : min=9.630762, Q1=12.610108, med=13.591683, Q3=14.733215, max=17.505495
+WMST MLE: min=10.391991, Q1=13.440464, med=14.678607, Q3=15.567486, max=19.108952
+
+Note: PP=Posterior Predictive (area under empirical S_post), MLE=plug-in estimate (area under S(t; alpha_hat, lambda_hat)).
+See PNGs: MST_boxplot_pp_vs_mle.png, RMST_boxplot_pp_vs_mle.png, WMST_boxplot_pp_vs_mle.png

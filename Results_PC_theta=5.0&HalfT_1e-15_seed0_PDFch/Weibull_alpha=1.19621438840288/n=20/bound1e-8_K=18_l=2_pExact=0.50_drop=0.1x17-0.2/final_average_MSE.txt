@@ -1,0 +1,56 @@
+=== Average of MSE over 100 runs ===
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=20, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== Jeffreys MSE (Bayes predictive) ===
+Average MSE(MST)  : 35.517351  [used runs: 100/100]
+Average MSE(RMST) : 3.042002  [used runs: 100/100]
+Average MSE(WMST) : 3.025819  [used runs: 100/100]
+--- Five-number summary (Jeffreys) ---
+MST  -> min=0.005270, 25%=1.867553, median=10.508918, 75%=43.383392, max=351.296763
+RMST -> min=0.000803, 25%=0.298297, median=1.354724, 75%=3.731123, max=24.016169
+WMST -> min=0.000527, 25%=0.292261, median=1.352459, 75%=3.701449, max=23.945300
+
+=== Jeffreys posterior-mean MSE (direct metrics) ===
+Average MSE(MST)  : 34.813657
+Average MSE(RMST) : 3.021083
+Average MSE(WMST) : 3.004866
+--- Five-number summary (posterior-mean) ---
+MST  -> min=0.005270, 25%=1.867553, median=10.508918, 75%=43.383392, max=351.296763
+RMST -> min=0.000803, 25%=0.298297, median=1.354724, 75%=3.731123, max=24.016169
+WMST -> min=0.000527, 25%=0.292261, median=1.352459, 75%=3.701449, max=23.945300
+
+=== Jeffreys posterior-median MSE (direct metrics) ===
+Average MSE(MST)  : 25.903301
+Average MSE(RMST) : 3.084590
+Average MSE(WMST) : 3.069885
+--- Five-number summary (posterior-median) ---
+MST  -> min=0.001467, 25%=1.841672, median=10.054910, 75%=29.106225, max=262.208904
+RMST -> min=0.000058, 25%=0.290157, median=1.351348, 75%=3.722365, max=24.762483
+WMST -> min=0.000110, 25%=0.290666, median=1.340336, 75%=3.704115, max=24.712873
+
+=== MLE-based MSE ===
+Average MSE(MST)  : 25.803117  [used runs: 94/100]
+Average MSE(RMST) : 3.167589  [used runs: 94/100]
+Average MSE(WMST) : 3.158357  [used runs: 94/100]
+--- Five-number summary (MLE) ---
+MST  -> min=0.000242, 25%=1.762933, median=9.540483, 75%=23.339257, max=354.521803
+RMST -> min=0.000357, 25%=0.201155, median=1.209279, 75%=4.983535, max=21.940074
+WMST -> min=0.000463, 25%=0.211807, median=1.205023, 75%=4.971776, max=21.910559
+
+=== Parameter MSE (MLE) ===
+alpha  : 0.064003
+lambda : 0.000577
+
+=== Average Prediction Interval Coverage (95%) ===
+Bayes Posterior Predictive Coverage : 0.977100  [used runs: 100/100]
+MLE  Predictive Coverage            : 0.967979  [used runs: 94/100]
+
+=== Matched-set Averages ===
+[Bayes | MLE-valid]  MSE(MST)  : 36.662400  [runs: 94]
+[Bayes | MLE-valid]  MSE(RMST) : 3.162150  [runs: 94]
+[Bayes | MLE-valid]  MSE(WMST) : 3.145717  [runs: 94]
+[MLE   | Bayes-valid] MSE(MST) : 25.803117  [runs: 94]
+[MLE   | Bayes-valid] MSE(RMST): 3.167589  [runs: 94]
+[MLE   | Bayes-valid] MSE(WMST): 3.158357  [runs: 94]

@@ -1,0 +1,52 @@
+Run 47/100
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=20, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== Data Generation Summary ===
+Number of exact events    : 9
+Number of right-censored : 3
+Number of interval-cens. : 8
+
+=== MLE-based MSE ===
+MSE(MST) : 1.845784
+MSE(RMST): 0.176987
+MSE(WMST): 0.177067
+
+MLE Parameter Estimates:
+ alpha_mle=1.222548, lambda_mle=0.025812
+
+======= [Prior: Jeffreys(PC/t)] Posterior MST, RMST, WMST distribution ========
+MST  : mean=19.644973, median=18.797978, 95%CI=(12.209688,31.781992)
+RMST : mean=13.599347, median=13.597880, 95%CI=(10.348387,16.887250)
+WMST : mean=13.033437, median=13.030742, 95%CI=(9.794200,16.313840)
+
+Squared-error (posterior-mean vs. truth)
+MST  : 0.126044
+RMST : 1.961828
+WMST : 1.945029
+
+Squared-error (posterior-median vs. truth)
+MST  : 1.444857
+RMST : 1.965941
+WMST : 1.952556
+
+=== [Prior: Jeffreys(PC/t)] Posterior Predictive MSE ===
+MSE(MST) : 0.002941
+MSE(RMST): 1.418961
+MSE(WMST): 1.403306
+
+=== Prediction Interval (95%) and Coverage ===
+Test data size: 100
+Bayes Posterior Predictive Interval: [0.408581, 75.504956]
+Bayes Posterior Predictive Coverage : 0.990000
+MLE Predictive Interval            : [0.751131, 105.562329]
+MLE  Predictive Coverage           : 0.980000
+
+=== Bayes Posterior Predictive Mean and MSE ===
+Posterior Predictive Mean : 19.589575
+Predictive MSE vs Test Data: 202.356622
+
+=== MLE Predictive Mean and MSE ===
+MLE Predictive Mean         : 28.536186
+Predictive MSE vs Test Data : 373.424404

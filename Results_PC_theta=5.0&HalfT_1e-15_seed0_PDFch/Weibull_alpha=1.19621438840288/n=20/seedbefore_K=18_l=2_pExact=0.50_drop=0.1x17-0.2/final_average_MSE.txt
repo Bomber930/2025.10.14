@@ -1,0 +1,49 @@
+=== Average of MSE over 100 runs ===
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=20, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== Jeffreys MSE ===
+Average MSE(MST)  : 34.286119
+Average MSE(RMST) : 3.045332
+Average MSE(WMST) : 3.029346
+--- Five-number summary (Jeffreys) ---
+MST  -> min=0.001318, 25%=2.031662, median=10.039410, 75%=42.374521, max=337.248739
+RMST -> min=0.000204, 25%=0.346026, median=1.259741, 75%=3.762645, max=24.100997
+WMST -> min=0.000078, 25%=0.346112, median=1.246262, 75%=3.731983, max=24.030196
+
+=== Jeffreys posterior-mean MSE (direct metrics) ===
+Average MSE(MST)  : 34.329571
+Average MSE(RMST) : 3.024074
+Average MSE(WMST) : 3.007871
+--- Five-number summary (posterior-mean) ---
+MST  -> min=0.001318, 25%=2.031662, median=10.039410, 75%=42.374521, max=337.248739
+RMST -> min=0.000204, 25%=0.346026, median=1.259741, 75%=3.762645, max=24.100997
+WMST -> min=0.000078, 25%=0.346112, median=1.246262, 75%=3.731983, max=24.030196
+
+=== Jeffreys posterior-median MSE (direct metrics) ===
+Average MSE(MST)  : 25.758930
+Average MSE(RMST) : 3.088262
+Average MSE(WMST) : 3.073246
+--- Five-number summary (posterior-median) ---
+MST  -> min=0.000065, 25%=1.560373, median=9.891748, 75%=29.881772, max=256.457060
+RMST -> min=0.000104, 25%=0.343067, median=1.255613, 75%=3.716928, max=24.862243
+WMST -> min=0.000202, 25%=0.343733, median=1.245805, 75%=3.690665, max=24.814527
+
+=== MLE-based MSE ===
+Average MSE(MST)  : 25.803117
+Average MSE(RMST) : 3.167589
+Average MSE(WMST) : 3.158357
+--- Five-number summary (MLE) ---
+MST  -> min=0.000242, 25%=1.762933, median=9.540483, 75%=23.339257, max=354.521803
+RMST -> min=0.000357, 25%=0.201155, median=1.209279, 75%=4.983535, max=21.940074
+WMST -> min=0.000463, 25%=0.211807, median=1.205023, 75%=4.971776, max=21.910559
+
+=== Parameter MSE (MLE) ===
+alpha  : 0.064003
+lambda : 0.000577
+
+=== Average Prediction Interval Coverage (95%) over 100 runs ===
+Bayes Posterior Predictive Coverage : 0.977100
+MLE  Predictive Coverage            : 0.967979
+

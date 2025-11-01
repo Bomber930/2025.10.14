@@ -1,0 +1,35 @@
+=== Average of MSE over 100 runs ===
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=300, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== Jeffreys MSE ===
+Average MSE(MST)  : 1.353778
+Average MSE(RMST) : 0.267921
+Average MSE(WMST) : 0.266767
+--- Five-number summary (Jeffreys) ---
+MST  -> min=0.000018, 25%=0.100274, median=0.388516, 75%=1.857096, max=8.139272
+RMST -> min=0.000000, 25%=0.018262, median=0.070225, 75%=0.345288, max=1.571738
+WMST -> min=0.000001, 25%=0.017902, median=0.069983, 75%=0.344289, max=1.567827
+
+=== Jeffreys posterior-mean MSE (direct metrics) ===
+Average MSE(MST)  : 1.282868
+Average MSE(RMST) : 0.247961
+Average MSE(WMST) : 0.246889
+--- Five-number summary (posterior-mean) ---
+MST  -> min=0.000018, 25%=0.100274, median=0.388516, 75%=1.857096, max=8.139272
+RMST -> min=0.000000, 25%=0.018262, median=0.070225, 75%=0.345288, max=1.571738
+WMST -> min=0.000001, 25%=0.017902, median=0.069983, 75%=0.344289, max=1.567827
+
+=== Jeffreys posterior-median MSE (direct metrics) ===
+Average MSE(MST)  : 1.253202
+Average MSE(RMST) : 0.248288
+Average MSE(WMST) : 0.247284
+--- Five-number summary (posterior-median) ---
+MST  -> min=0.000848, 25%=0.118740, median=0.392958, 75%=1.664003, max=8.282793
+RMST -> min=0.000003, 25%=0.016743, median=0.076014, 75%=0.343566, max=1.562392
+WMST -> min=0.000003, 25%=0.016467, median=0.075392, 75%=0.342307, max=1.559203
+
+=== Average Prediction Interval Coverage (95%) over 100 runs ===
+Bayes Posterior Predictive Coverage : 0.955300
+

@@ -1,0 +1,50 @@
+Run 98/100
+Weibull: alpha_true=1.19621438840288, lambda_true=0.0258423328724686
+n=20, K=18, l=2, p_exact=0.5, p_drop=0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.2
+tau=24, tau1=0.5754, tau2=24
+
+=== Data Generation Summary ===
+Number of exact events    : 7
+Number of right-censored : 1
+Number of interval-cens. : 12
+
+=== MLE-based MSE ===
+MSE(MST) : 0.248736
+MSE(RMST): 3.225040
+MSE(WMST): 3.213436
+
+MLE Parameter Estimates:
+ alpha_mle=1.842486, lambda_mle=0.003376
+
+======= [Prior: (PC/halft)] Posterior MST, RMST, WMST distribution ========
+MST  : mean=20.094181, median=19.578322, 95%CI=(14.067926,29.037124)
+RMST : mean=15.188600, median=15.211710, 95%CI=(11.974766,18.288637)
+WMST : mean=14.616756, median=14.637281, 95%CI=(11.406633,17.713530)
+
+=== [Prior: (PC/halft)] Posterior Predictive MSE ===
+MSE(MST) : 0.031197
+MSE(RMST): 0.038505
+MSE(WMST): 0.038462
+
+=== Prediction Interval (95%) and Coverage ===
+Test data size: 100
+Bayes Posterior Predictive Interval: [1.036597, 62.853827]
+Bayes Posterior Predictive Coverage : 0.960000
+MLE Predictive Interval            : [2.404949, 170343633.429617]
+MLE  Predictive Coverage           : 0.920000
+
+=== Bayes Posterior Predictive Mean and MSE ===
+Posterior Predictive Mean : 19.795791
+Predictive MSE vs Test Data: 200.105743
+
+=== MLE Predictive Mean and MSE ===
+MLE Predictive Mean         : 1994973029352068173068800208280040002424662228828008826862642026044248064084880204222644826486860260442068488608.000000
+Predictive MSE vs Test Data : 3979917387842167879664446260888468646244220800820646260282688844042808808002668202402444828888666200466084624200002268006222866048044266448848840862204846804884682242660028404242040448206644264424628668264048886060822244424.000000
+
+=== Prediction Interval Width (Bayes / MLE) ===
+Bayes 95% PI width : 61.817230
+MLE   95% PI width : 170343631.024669
+
+=== Bayes Parameter Estimates (posterior) ===
+ alpha_mean=1.321648, alpha_median=1.278581
+ lambda_mean=0.024692, lambda_median=0.020473
